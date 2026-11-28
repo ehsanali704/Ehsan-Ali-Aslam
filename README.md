@@ -2,7 +2,7 @@
 # Hi, I'm Ehsan 👋
 
 
-Bioinformatics researcher working in **In silico Research & R&D**, focusing on viral genomics, molecular characterization, structural bioinformatics, immunoinformatics, and computational approaches for vaccine research.
+Bioinformatics researcher working in **R&D**, focusing on viral genomics, molecular characterization, structural bioinformatics, immunoinformatics, and computational approaches for vaccine research.
 
 My work integrates biological data with computational analysis to understand viral evolution, protein structure, molecular interactions, and host–pathogen relationships.
 
